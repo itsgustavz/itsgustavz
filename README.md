@@ -1,42 +1,55 @@
 
-<br clear="both">
+# Gustavo Santiago
 
-<h1 align="left">Olá, me chamo Gustavo Santiago</h1>
+**Estudante de Ciência da Computação | Python | Cibersegurança**
 
-###
+Brasil 🇧🇷
 
-<img src="https://raw.githubusercontent.com/itsgustavz/itsgustavz/snake-output/snake.svg" alt="Snake animation" />
+Sou estudante da Universidade Federal do ABC (UFABC), direcionando minha formação para Ciência da Computação, com interesse em Cibersegurança.
 
-###
+Atualmente, estou desenvolvendo minha base em programação com Python, enquanto aprofundo meus conhecimentos em redes de computadores, sistemas operacionais e fundamentos de segurança da informação.
 
-<div align="left">
-  <img src="https://raw.githubusercontent.com/itsgustavz/itsgustavz/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-</div>
+Gosto de aprender na prática, desenvolver projetos e aprimorar continuamente minhas habilidades técnicas.
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo" />
-</div>
+### Sobre mim
 
-###
+- 🎓 Estudante da Universidade Federal do ABC (UFABC).
+- 🐍 Desenvolvendo conhecimentos em programação com Python.
+- 🔐 Interesse em Cibersegurança e Segurança da Informação.
+- 🚀 Desenvolvendo projetos práticos para consolidar meus conhecimentos.
 
-  </a>
-  <a href="https://www.instagram.com/">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="35" alt="instagram logo" />
-  </a>
-  <a href="mailto:SEUEMAIL@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-</div>
+### Projetos
 
-###
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Pedra, Papel e Tesoura](https://github.com/itsgustavz) | Implementação do jogo clássico executada pelo terminal. | Python |
+| [Secure Access](https://github.com/itsgustavz) | Projeto básico de autenticação para praticar lógica de programação. | Python |
+
+### Tecnologias e ferramentas
+
+**Linguagens de programação**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Ferramentas e ambiente de desenvolvimento**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+### Atualmente estudando
+
+- Python e lógica de programação.
+- Git e GitHub.
+- SQL e bancos de dados.
+- Fundamentos de redes de computadores.
+- Fundamentos de Cibersegurança.
+
+### Contato
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsgustavz)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/gustavo-santiago-87a3aa454)
