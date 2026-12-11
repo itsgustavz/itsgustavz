@@ -38,7 +38,6 @@ Gosto de aprender na prática, desenvolver projetos e aprimorar continuamente mi
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ### Atualmente estudando
 
@@ -47,9 +46,3 @@ Gosto de aprender na prática, desenvolver projetos e aprimorar continuamente mi
 - SQL e bancos de dados.
 - Fundamentos de redes de computadores.
 - Fundamentos de Cibersegurança.
-
-### Contato
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsgustavz)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/gustavo-santiago-87a3aa454)
