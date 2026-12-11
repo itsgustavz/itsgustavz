@@ -24,8 +24,8 @@ Gosto de aprender na prática, desenvolver projetos e aprimorar continuamente mi
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Pedra, Papel e Tesoura](https://github.com/itsgustavz) | Implementação do jogo clássico executada pelo terminal. | Python |
-| [Secure Access](https://github.com/itsgustavz) | Projeto básico de autenticação para praticar lógica de programação. | Python |
+| [Pedra, Papel e Tesoura](https://github.com/itsgustavz/curso-em-video-python.git) | Abra a aba exercícios, abra o ex027. | Python |
+| [Secure Access](https://github.com/itsgustavz/secureacessv2.0.git) | Projeto básico de autenticação para praticar lógica de programação. | Python |
 
 ### Tecnologias e ferramentas
 
