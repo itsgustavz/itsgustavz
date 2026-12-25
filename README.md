@@ -24,7 +24,7 @@ Gosto de aprender na prática, desenvolver projetos e aprimorar continuamente mi
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Gerenciador de Tarefas](https://github.com/itsgustavz/task-manager.git) | Abra a aba exercícios, abra o ex027. | Python |
+| [Gerenciador de Tarefas](https://github.com/itsgustavz/task-manager.git) | Gerenciador de tarefas em Python para praticar listas e lógica de programação. | Python |
 | [Secure Access](https://github.com/itsgustavz/secureacessv2.0.git) | Projeto básico de autenticação para praticar lógica de programação. | Python |
 
 ### Tecnologias e ferramentas
